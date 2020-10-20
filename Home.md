@@ -44,3 +44,6 @@ To assist hobbyist traders in their journey, this app will:
 .6) _Post Response_: Responds with a 200 OK status code upon success, or responds with 500 status code upon failure.
 
 
+## References
+
+Curry, David. “Robinhood Revenue and Usage Statistics (2020).” Business of Apps, 15 Oct. 2020, www.businessofapps.com/data/robinhood-statistics/. 
