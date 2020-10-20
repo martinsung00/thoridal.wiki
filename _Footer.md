@@ -1,0 +1,1 @@
+<sup>1</sup> Curry, 2015 
