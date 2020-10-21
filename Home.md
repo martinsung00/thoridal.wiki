@@ -29,19 +29,19 @@ To assist hobbyist traders in their journey, this app will:
 
 ![Image of the Architecture of Thori'dal](https://user-images.githubusercontent.com/61127851/96557159-ba865380-126e-11eb-9344-9c04bd1bb161.png)
 
-.1a) _Get Request_ (History Search): Sends a get request to the server with a specified parameter and retrieves relevant data ; parameters include: date, stock symbol, and reference number.  
+<sup>1a</sup> _Get Request_ (History Search): Sends a get request to the server with a specified parameter and retrieves relevant data ; parameters include: date, stock symbol, and reference number.  
 
-.1b) _Get Request_ (Weekly Statistics): Automatically sends in a get request to the server and retrieves five of the latest trades from the temporary database.
+<sup>1b</sup> _Get Request_ (Weekly Statistics): Automatically sends in a get request to the server and retrieves five of the latest trades from the temporary database.
 
-.2)  _Post Request_: Sends a post request to the server, and stores the forum data into the temporary PSQL database while deleting the oldest entry if the number of trades in the temporary database exceeds five. It then store the relevant data into the primary PSQL database.
+<sup>2</sup> _Post Request_: Sends a post request to the server, and stores the forum data into the temporary PSQL database while deleting the oldest entry if the number of trades in the temporary database exceeds five. It then store the relevant data into the primary PSQL database.
 
-.3) _Database Query_ (Retrieve): Retrieves trade by specified parameters if the get request is a history search. Retrieves all five trades from the temporary database for weekly statistics' get request.
+<sup>3</sup> _Database Query_ (Retrieve): Retrieves trade by specified parameters if the get request is a history search. Retrieves all five trades from the temporary database for weekly statistics' get request.
 
-.4) _Database Query_ (Store): Stores the latest form data in both the temporary database and primary database.
+<sup>4</sup> _Database Query_ (Store): Stores the latest form data in both the temporary database and primary database.
 
-.5) _Get Response_: Responds with relevant data in accordance to the get request.
+<sup>5</sup> _Get Response_: Responds with relevant data in accordance to the get request.
 
-.6) _Post Response_: Responds with a 200 OK status code upon success, or responds with 500 status code upon failure.
+<sup>6</sup> _Post Response_: Responds with a 200 OK status code upon success, or responds with 500 status code upon failure.
 
 
 ## References
